@@ -30,7 +30,7 @@ flowchart LR
 
 | Tahap | Status |
 |---|---|
-| 1. Ingestion UTC | In Progress |
+| 1. Ingestion UTC | Done (Verified) |
 | 2. Quality gate PySpark | Not Started |
 | 3. Warehouse Supabase | Not Started |
 | 4. Dashboard Streamlit | Not Started |
