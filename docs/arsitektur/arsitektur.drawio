@@ -1,0 +1,94 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="arsitektur" name="Arsitektur">
+    <mxGraphModel dx="1549" dy="1390" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="800" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="gc" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fontSize=16;fontStyle=1;verticalAlign=top;align=left;spacingLeft=14;spacingTop=8;fillColor=#F5F6F8;strokeColor=#B3B8C0;" value="Google Colab (dijalankan manual)" vertex="1">
+          <mxGeometry height="290" width="1300" x="240" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="gs" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fontSize=16;fontStyle=1;verticalAlign=top;align=left;spacingLeft=14;spacingTop=8;fillColor=#F5F6F8;strokeColor=#B3B8C0;" value="Streamlit Community Cloud" vertex="1">
+          <mxGeometry height="310" width="460" x="460" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="gd" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fontSize=16;fontStyle=1;verticalAlign=top;align=left;spacingLeft=14;spacingTop=8;fillColor=#F5F6F8;strokeColor=#B3B8C0;" value="Supabase" vertex="1">
+          <mxGeometry height="310" width="440" x="1100" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="usgs" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#666666;" value="&lt;b&gt;USGS API&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px&quot;&gt;data gempa&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="140" x="20" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="n1" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#666666;" value="&lt;b&gt;Notebook 01&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px&quot;&gt;Ingestion per hari UTC&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="160" x="270" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="f1" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontSize=14;fillColor=#DAE8FC;strokeColor=#6C8EBF;" value="&lt;b&gt;events_flat.jsonl&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px&quot;&gt;JSON Lines&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="180" x="510" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="n2" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#666666;" value="&lt;b&gt;Notebook 02&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px&quot;&gt;Quality gate PySpark&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="160" x="780" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="f2" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontSize=14;fillColor=#DAE8FC;strokeColor=#6C8EBF;" value="&lt;b&gt;stage2.zip&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px&quot;&gt;Parquet bersih, JSON karantina&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="180" x="1020" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="n3" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#666666;" value="&lt;b&gt;Notebook 03&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px&quot;&gt;Load dan UPSERT&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="170" x="1340" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="s1" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontSize=14;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Colab Secrets&lt;/b&gt;" vertex="1">
+          <mxGeometry height="45" width="180" x="1020" y="255" as="geometry" />
+        </mxCell>
+        <mxCell id="pool" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#666666;" value="&lt;b&gt;Session Pooler&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px&quot;&gt;port 5432&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="170" x="1340" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="db" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontSize=14;fillColor=#DAE8FC;strokeColor=#6C8EBF;" value="&lt;b&gt;PostgreSQL&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px&quot;&gt;events, daily_summary, pipeline_runs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="380" x="1130" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="app" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#666666;" value="&lt;b&gt;app.py&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px&quot;&gt;cache query 10 menit&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="200" x="690" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="s2" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontSize=14;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Streamlit Secrets&lt;/b&gt;" vertex="1">
+          <mxGeometry height="45" width="200" x="690" y="665" as="geometry" />
+        </mxCell>
+        <mxCell id="user" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#666666;" value="&lt;b&gt;Pengguna&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px&quot;&gt;browser&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="140" x="20" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="git" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#666666;" value="&lt;b&gt;GitHub&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px&quot;&gt;kode tanpa password&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="180" x="20" y="647" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="usgs" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#222222;" target="n1" value="HTTPS">
+          <mxGeometry relative="1" x="-0.25" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="n1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#222222;" target="f1" value="tulis">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="f1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#222222;" target="n2" value="unggah">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="n2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#222222;" target="f2" value="tulis">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="f2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#222222;" target="n3" value="unggah">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="s1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;dashed=1;strokeColor=#B97800;" target="n3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="n3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#222222;" target="pool" value="PostgreSQL + SSL&lt;br&gt;COPY, UPSERT">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="pool" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.7763;entryY=0;entryDx=0;entryDy=0;strokeColor=#222222;" target="db" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="app" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#222222;" target="pool" value="PostgreSQL + SSL&lt;br&gt;SELECT (read-only)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="s2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;dashed=1;strokeColor=#B97800;" target="app" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="app" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#222222;" target="user" value="HTTPS">
+          <mxGeometry relative="1" x="0.45" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="git" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.829;entryDx=0;entryDy=0;strokeColor=#222222;" target="gs" value="deploy branch main">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
