@@ -20,11 +20,11 @@ flowchart LR
 | Folder | Isi | Penanggung jawab | Status |
 |---|---|---|---|
 | [`notebooks/`](notebooks/) | Notebook Colab, dinomori sesuai urutan menjalankan | Hanif | Selesai |
-| [`sql/`](sql/) | Skrip tabel, UPSERT, dan cek duplikat untuk Supabase | Hanif | Selesai |
+| [`sql/`](sql/) | Skrip tabel, UPSERT, dan cek duplikat untuk Supabase | Hanif, Afif | Selesai |
 | [`dashboard/`](dashboard/) | Aplikasi Streamlit (`app.py`) | Hanif | Selesai |
-| [`data/`](data/) | Hasil run lokal dan contoh data kecil | Semua | Sebagian |
-| [`docs/`](docs/) | Diagram, uji QA, screenshot bukti, dan laporan | Hanif | Sebagian: bukti tahap 1-4 |
-| `.streamlit/` | Contoh format secrets untuk dashboard | Afif | Sebagian: contoh format |
+| [`data/`](data/) | Hasil run lokal dan contoh data kecil | Valen, Afif | Sebagian |
+| [`docs/`](docs/) | Diagram, uji QA, screenshot bukti, dan laporan | Afif, Hanif | Sebagian: bukti tahap 1-4 |
+| `.streamlit/` | Contoh format secrets untuk dashboard | Semua | Sebagian: contoh format |
 
 ## Status
 
