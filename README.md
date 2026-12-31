@@ -19,11 +19,11 @@ flowchart LR
 
 | Folder | Isi | Penanggung jawab |
 |---|---|---|
-| [`notebooks/`](notebooks/) | Notebook Colab, dinomori sesuai urutan menjalankan | Hanif, Afif |
-| [`sql/`](sql/) | Skrip tabel, UPSERT, dan cek duplikat untuk Supabase | Afif |
+| [`notebooks/`](notebooks/) | Notebook Colab, dinomori sesuai urutan menjalankan | Hanif (01, 03), Afif (02) |
+| [`sql/`](sql/) | Skrip tabel, UPSERT, dan cek duplikat untuk Supabase | Afif (01, 03), Hanif (02) |
 | [`dashboard/`](dashboard/) | Aplikasi Streamlit (`app.py`) | Valentino |
 | [`data/`](data/) | Hasil run lokal (tidak di-commit) dan contoh data kecil | Hanif |
-| [`docs/`](docs/) | Diagram, uji QA, screenshot bukti, dan laporan | Semua |
+| [`docs/`](docs/) | Diagram, uji QA, screenshot bukti, dan laporan | Semua, dikoordinasi Hanif |
 | `.streamlit/` | Contoh format secrets untuk dashboard | Valentino |
 
 ## Status
@@ -40,7 +40,7 @@ flowchart LR
 
 | Nama | NIM | GitHub | Peran |
 |---|---|---|---|
-| Hanif | L200240048 | _isi_ | 1. Ingestion & Time-Window Engineer |
+| Hanif | L200240048 | hanif-510 | 1. Ingestion & Time-Window Engineer, load Supabase (bagian Peran 2), koordinator laporan |
 | Muhammad Afif Haravi | L200240018 | _isi_ | 2. Spark & Warehouse Engineer |
 | Muhammad Valentino Khansa | L200240016 | _isi_ | 3. Dashboard & Cloud Deployment Engineer |
 
