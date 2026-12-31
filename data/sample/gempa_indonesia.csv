@@ -1,0 +1,27 @@
+event_id,event_time,magnitude,magnitude_level,depth_km,depth_level,latitude,longitude,place,url
+us7000u6yx,2026-12-18 07:06:48.168+00:00,5.9,moderate,104.467,intermediate,-9.4871,121.3981,"76 km SSW of Ende, Indonesia",https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yx
+us7000u78j,2026-12-19 06:03:01.622+00:00,5.7,moderate,10.0,shallow,-5.059,130.4188,"252 km SE of Masohi, Indonesia",https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78j
+us7000u8pf,2026-12-26 21:08:37.510+00:00,5.5,moderate,639.433,deep,-6.9537,123.4662,"190 km SSE of Baubau, Indonesia",https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8pf
+us7000u8jv,2026-12-25 21:52:23.612+00:00,5.5,moderate,35.0,shallow,0.8933,119.93,"199 km N of Palu, Indonesia",https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8jv
+us7000u8rs,2026-12-27 04:03:08.377+00:00,5.4,moderate,10.0,shallow,-3.1129,127.2231,"124 km WNW of Ambon, Indonesia",https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8rs
+us7000u8bi,2026-12-24 14:22:39.831+00:00,5.2,moderate,10.0,shallow,-2.1893,98.8987,"78 km WSW of Tuapejat, Indonesia",https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bi
+us7000u91t,2026-12-28 18:45:33.494+00:00,5.1,moderate,64.499,shallow,0.5208,126.9013,"61 km WSW of Ternate, Indonesia",https://earthquake.usgs.gov/earthquakes/eventpage/us7000u91t
+us7000u7v7,2026-12-22 09:30:13.456+00:00,5.0,moderate,30.82,shallow,-6.0516,104.4741,"111 km SW of Bandar Lampung, Indonesia",https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7v7
+us7000u7e5,2026-12-20 08:16:55.179+00:00,4.9,light,35.0,shallow,0.5122,126.098,"146 km WSW of Ternate, Indonesia",https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7e5
+us7000u890,2026-12-24 02:04:11.887+00:00,4.6,light,187.454,intermediate,-5.4834,129.7653,"254 km SSE of Amahai, Indonesia",https://earthquake.usgs.gov/earthquakes/eventpage/us7000u890
+us7000u7tc,2026-12-22 00:48:58.228+00:00,4.6,light,100.951,intermediate,-5.3599,130.447,"257 km W of Tual, Indonesia",https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7tc
+us7000u7nf,2026-12-21 16:56:42.307+00:00,4.6,light,35.0,shallow,-9.4352,112.8761,"136 km S of Dampit, Indonesia",https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7nf
+us7000u7df,2026-12-20 04:49:09.350+00:00,4.6,light,73.315,intermediate,-5.3676,130.3766,"264 km W of Tual, Indonesia",https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7df
+us7000u75j,2026-12-18 20:02:02.834+00:00,4.6,light,18.312,shallow,-7.3562,105.42,"117 km SSW of Labuan, Indonesia",https://earthquake.usgs.gov/earthquakes/eventpage/us7000u75j
+us7000u8ry,2026-12-27 04:49:56.998+00:00,4.5,light,118.62,intermediate,-6.1334,130.6849,"235 km WSW of Tual, Indonesia",https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ry
+us7000u8kr,2026-12-26 00:25:22.141+00:00,4.5,light,10.0,shallow,-2.2964,98.6835,"105 km WSW of Tuapejat, Indonesia",https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8kr
+us7000u85g,2026-12-23 19:45:57.331+00:00,4.5,light,9.643,shallow,-5.0358,130.5594,"251 km WNW of Tual, Indonesia",https://earthquake.usgs.gov/earthquakes/eventpage/us7000u85g
+us7000u74t,2026-12-18 18:03:22.303+00:00,4.5,light,193.271,intermediate,0.256,121.9855,"123 km WSW of Gorontalo, Indonesia",https://earthquake.usgs.gov/earthquakes/eventpage/us7000u74t
+us7000u6xp,2026-12-18 01:40:56.707+00:00,4.5,light,10.0,shallow,-5.932,127.0568,"277 km SSW of Ambon, Indonesia",https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6xp
+us7000u99p,2026-12-29 22:40:50.903+00:00,4.4,light,73.396,intermediate,3.3405,126.4474,"248 km NW of Tobelo, Indonesia",https://earthquake.usgs.gov/earthquakes/eventpage/us7000u99p
+us7000u8bf,2026-12-24 13:44:51.920+00:00,4.4,light,10.0,shallow,-2.9078,136.3705,"108 km ENE of Nabire, Indonesia",https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bf
+us7000u863,2026-12-23 17:13:14.769+00:00,4.4,light,10.0,shallow,1.6982,99.1433,"38 km NNW of Padangsidempuan, Indonesia",https://earthquake.usgs.gov/earthquakes/eventpage/us7000u863
+us7000u7vv,2026-12-22 12:48:21.255+00:00,4.4,light,10.0,shallow,-7.5189,120.9106,"130 km NNE of Ruteng, Indonesia",https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7vv
+us7000u757,2026-12-18 19:16:34.912+00:00,4.4,light,48.877,shallow,-9.4144,113.9541,"114 km S of Gambiran Satu, Indonesia",https://earthquake.usgs.gov/earthquakes/eventpage/us7000u757
+us7000u8je,2026-12-25 20:19:18.161+00:00,4.3,light,51.721,shallow,-6.5345,130.3128,"288 km WSW of Tual, Indonesia",https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8je
+us7000u97k,2026-12-29 13:55:01.796+00:00,4.1,light,102.733,intermediate,-4.0357,128.9282,"76 km S of Amahai, Indonesia",https://earthquake.usgs.gov/earthquakes/eventpage/us7000u97k
