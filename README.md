@@ -17,32 +17,34 @@ flowchart LR
 
 ## Isi folder
 
-| Folder | Isi | Penanggung jawab |
-|---|---|---|
-| [`notebooks/`](notebooks/) | Notebook Colab, dinomori sesuai urutan menjalankan | Hanif |
-| [`sql/`](sql/) | Skrip tabel, UPSERT, dan cek duplikat untuk Supabase | Afif, Hanif |
-| [`dashboard/`](dashboard/) | Aplikasi Streamlit (`app.py`) | Valentino |
-| [`data/`](data/) | Hasil run lokal dan contoh data kecil | Semua |
-| [`docs/`](docs/) | Diagram, uji QA, screenshot bukti, dan laporan | Hanif |
-| `.streamlit/` | Contoh format secrets untuk dashboard | Afif |
+| Folder | Isi | Penanggung jawab | Status |
+|---|---|---|---|
+| [`notebooks/`](notebooks/) | Notebook Colab, dinomori sesuai urutan menjalankan | Hanif | Selesai |
+| [`sql/`](sql/) | Skrip tabel, UPSERT, dan cek duplikat untuk Supabase | Hanif | Selesai |
+| [`dashboard/`](dashboard/) | Aplikasi Streamlit (`app.py`) | Valentino | Belum dimulai |
+| [`data/`](data/) | Hasil run lokal dan contoh data kecil | Semua | Sebagian |
+| [`docs/`](docs/) | Diagram, uji QA, screenshot bukti, dan laporan | Hanif | Sebagian: bukti tahap 1-3 |
+| `.streamlit/` | Contoh format secrets untuk dashboard | Afif | Sebagian: contoh format |
 
 ## Status
 
-| Tahap | Status |
-|---|---|
-| 1. Ingestion UTC | Done (Verified) |
-| 2. Quality gate PySpark | Done (Verified) |
-| 3. Warehouse Supabase | Done (Verified) |
-| 4. Dashboard Streamlit | Not Started |
-| 5. Arsitektur, QA, laporan | Not Started |
+| Tahap | Status | Hasil | Bukti |
+|---|---|---|---|
+| 1. Ingestion UTC | Done (Verified) | 3.366 record dari 12 hari UTC, semua ID unik | [Lihat](docs/bukti/1_ingestion/) |
+| 2. Quality gate PySpark | Done (Verified) | 3.337 bersih, 29 dikarantina | [Lihat](docs/bukti/2_quality_gate/) |
+| 3. Warehouse Supabase | Done (Verified) | 3.337 baris, run ulang menghasilkan 0 duplikat | [Lihat](docs/bukti/3_warehouse/) |
+| 4. Dashboard Streamlit | Not Started | - | - |
+| 5. Arsitektur, QA, laporan | Not Started | - | - |
+
+Data: gempa USGS 18-29 Desember 2026 (UTC), run ingestion `20261231T061134Z`.
 
 ## Anggota
 
-| Nama | NIM | GitHub | Peran |
-|---|---|---|---|
-| Hanif | L200240048 | hanif-510 | 1. Ingestion & Time-Window Engineer, load Supabase (bagian Peran 2), koordinator laporan |
-| Muhammad Afif Haravi | L200240018 | _isi_ | 2. Spark & Warehouse Engineer |
-| Muhammad Valentino Khansa | L200240016 | _isi_ | 3. Dashboard & Cloud Deployment Engineer |
+| Nama | NIM | GitHub | Peran | Sudah selesai |
+|---|---|---|---|---|
+| Hanif | L200240048 | [hanif-510](https://github.com/hanif-510) | 1. Ingestion & Time-Window Engineer, koordinator laporan | Tahap 1, 2, dan 3 |
+| Muhammad Afif Haravi | L200240018 | _isi_ | 2. Spark & Warehouse Engineer | - |
+| Muhammad Valentino Khansa | L200240016 | _isi_ | 3. Dashboard & Cloud Deployment Engineer | - |
 
 Peran 4 (Architecture, QA & Reporting) dikerjakan bersama.
 
