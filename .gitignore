@@ -1,0 +1,16 @@
+# Rahasia
+.env
+.streamlit/secrets.toml
+
+# Hasil run
+run_*/
+
+# Python dan notebook
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Sistem
+.DS_Store
+Thumbs.db
