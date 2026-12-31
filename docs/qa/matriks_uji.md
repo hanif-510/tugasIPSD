@@ -10,7 +10,7 @@ Run ID: 20261231T123925Z
 | 2 | Waktu tanpa zona | Ditolak | Ditolak | Lulus |
 | 3 | Event di batas jendela | Hanya masuk satu jendela | Event nc75480071 hanya masuk jendela kanan | Lulus |
 | 4 | Pemecahan otomatis | Sama dengan hasil normal | 18 request, hasil sama dengan 1 request | Lulus |
-| 5 | Jendela lebar | Ditolak, HTTP 400 | 400 Bad Request |
+| 5 | Jendela lebar | Ditolak, HTTP 400 | 400 Bad Request | Lulus |
 
 ## Bukti
 
