@@ -19,12 +19,12 @@ flowchart LR
 
 | Folder | Isi | Penanggung jawab |
 |---|---|---|
-| [`notebooks/`](notebooks/) | Notebook Colab, dinomori sesuai urutan menjalankan | Hanif (01, 03), Afif (02) |
-| [`sql/`](sql/) | Skrip tabel, UPSERT, dan cek duplikat untuk Supabase | Afif (01, 03), Hanif (02) |
+| [`notebooks/`](notebooks/) | Notebook Colab, dinomori sesuai urutan menjalankan | Hanif |
+| [`sql/`](sql/) | Skrip tabel, UPSERT, dan cek duplikat untuk Supabase | Afif, Hanif |
 | [`dashboard/`](dashboard/) | Aplikasi Streamlit (`app.py`) | Valentino |
-| [`data/`](data/) | Hasil run lokal (tidak di-commit) dan contoh data kecil | Hanif |
-| [`docs/`](docs/) | Diagram, uji QA, screenshot bukti, dan laporan | Semua, dikoordinasi Hanif |
-| `.streamlit/` | Contoh format secrets untuk dashboard | Valentino |
+| [`data/`](data/) | Hasil run lokal dan contoh data kecil | Senua |
+| [`docs/`](docs/) | Diagram, uji QA, screenshot bukti, dan laporan | Hanif |
+| `.streamlit/` | Contoh format secrets untuk dashboard | Afif |
 
 ## Status
 
