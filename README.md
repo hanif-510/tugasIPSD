@@ -32,7 +32,7 @@ flowchart LR
 |---|---|
 | 1. Ingestion UTC | Done (Verified) |
 | 2. Quality gate PySpark | Done (Verified) |
-| 3. Warehouse Supabase | Not Started |
+| 3. Warehouse Supabase | Done (Verified) |
 | 4. Dashboard Streamlit | Not Started |
 | 5. Arsitektur, QA, laporan | Not Started |
 
