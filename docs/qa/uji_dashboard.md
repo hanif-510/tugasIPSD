@@ -1,14 +1,15 @@
 # Uji Dashboard
 
-Diuji oleh: Muhammad Valentino Khansa (L200240016)
-Tanggal: ...
+Kerangka uji: Muhammad Valentino Khansa (L200240016)
+Diuji oleh: Muhammad Afif Haravi (L200240018)
+Tanggal: 31 Desember 2026
 
 | No | Yang diuji | Yang diharapkan | Hasil sebenarnya | Status |
 |---|---|---|---|---|
-| 1 | Tanpa filter | Jumlah gempa 3.337 | ... | ... |
-| 2 | Cari lokasi "Indonesia" | Angka dan peta berubah | ... | ... |
-| 3 | Kedalaman "Dalam" | Hanya gempa 300 km ke atas | ... | ... |
-| 4 | Tanggal satu hari saja | Grafik hanya satu batang | ... | ... |
-| 5 | Lokasi asal, misalnya "xyz123" | Muncul pesan tidak ada gempa | ... | ... |
-| 6 | Tombol Unduh CSV | File terunduh dan bisa dibuka | ... | ... |
-| 7 | Dibuka lewat HP | Tampilan tetap terbaca | ... | ... |
+| 1 | Tanpa filter | Jumlah gempa 3.337 | Muncul 3.337 gempa | Lulus |
+| 2 | Cari lokasi "Indonesia" | Angka dan peta berubah | Menjadi 26 gempa, peta mendekat ke Indonesia | Lulus |
+| 3 | Kedalaman "Dalam" | 15 gempa | Muncul 15 gempa | Lulus |
+| 4 | Tanggal 18 Desember saja | 231 gempa, grafik satu batang | Muncul 231 gempa, satu batang | Lulus |
+| 5 | Lokasi "xyz123" | Muncul pesan tidak ada gempa | Muncul pesan "Tidak ada gempa yang cocok dengan filter ini" | Lulud |
+| 6 | Tombol Unduh CSV | File terunduh dan bisa dibuka | File gempa.csv terunduh dan bisa dibuka | Lulus |
+| 7 | Dibuka lewat HP | Tampilan tetap terbaca | Filter dan angka tersusun ke bawah, tetap terbaca | Lulus |
