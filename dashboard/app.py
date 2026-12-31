@@ -11,6 +11,9 @@ import streamlit as st
 
 MAGNITUDE_LEVELS = ["micro", "minor", "light", "moderate", "strong", "major", "great"]
 DEPTH_LEVELS = ["shallow", "intermediate", "deep"]
+MAGNITUDE_LABELS = {"micro": "Mikro (< 3)", "minor": "Minor (3-3,9)", "light": "Ringan (4-4,9)",
+                    "moderate": "Sedang (5-5,9)", "strong": "Kuat (6-6,9)",
+                    "major": "Besar (7-7,9)", "great": "Sangat besar (>= 8)"}
 DEPTH_LABELS = {"shallow": "Dangkal (< 70 km)", "intermediate": "Menengah (70-300 km)", "deep": "Dalam (>= 300 km)"}
 DEPTH_COLORS = {"shallow": "#6aabf1", "intermediate": "#2370cd", "deep": "#0e3d7e"}
 BLUE = "#257de0"
@@ -166,7 +169,7 @@ if pd.isna(bounds["first"]):
 first, last = bounds["first"], bounds["last"]
 c1, c2, c3, c4 = st.columns(4)
 period = c1.date_input("Tanggal (UTC)", (first, last), min_value=first, max_value=last, format="DD/MM/YYYY")
-magnitudes = c2.multiselect("Tingkat magnitudo", MAGNITUDE_LEVELS, placeholder="Semua")
+magnitudes = c2.multiselect("Tingkat magnitudo", MAGNITUDE_LEVELS, format_func=MAGNITUDE_LABELS.get, placeholder="Semua")
 depths = c3.multiselect("Kedalaman", DEPTH_LEVELS, format_func=DEPTH_LABELS.get, placeholder="Semua")
 place = c4.text_input("Cari lokasi", placeholder="contoh: Indonesia").strip()
 
