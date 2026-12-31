@@ -22,7 +22,7 @@ flowchart LR
 | [`notebooks/`](notebooks/) | Notebook Colab, dinomori sesuai urutan menjalankan | Hanif |
 | [`sql/`](sql/) | Skrip tabel, UPSERT, dan cek duplikat untuk Supabase | Afif, Hanif |
 | [`dashboard/`](dashboard/) | Aplikasi Streamlit (`app.py`) | Valentino |
-| [`data/`](data/) | Hasil run lokal dan contoh data kecil | Senua |
+| [`data/`](data/) | Hasil run lokal dan contoh data kecil | Semua |
 | [`docs/`](docs/) | Diagram, uji QA, screenshot bukti, dan laporan | Hanif |
 | `.streamlit/` | Contoh format secrets untuk dashboard | Afif |
 
